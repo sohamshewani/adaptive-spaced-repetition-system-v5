@@ -1,0 +1,8 @@
+// src/main.cpp
+#include <iostream>
+#include "engine.h"
+
+int main() {
+	std::cout << "Adaptive Spaced Repetition System" << std::endl;
+	return 0;
+}
